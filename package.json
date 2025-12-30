@@ -1,0 +1,14 @@
+{
+  "name": "perudo-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "devDependencies": {
+    "vitest": "^4.0.16"
+  }
+}

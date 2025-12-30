@@ -1,0 +1,20 @@
+{
+    "name": "@perudo/server",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "start": "wrangler dev",
+        "deploy": "wrangler deploy",
+        "build": "tsc"
+    },
+    "dependencies": {
+        "@perudo/shared": "*",
+        "hono": "^3.9.0"
+    },
+    "devDependencies": {
+        "@cloudflare/vitest-pool-workers": "^0.11.1",
+        "@cloudflare/workers-types": "^4.20241230.0",
+        "typescript": "^5.0.0",
+        "wrangler": "^3.99.0"
+    }
+}

@@ -1,0 +1,20 @@
+name = "perudo-server"
+main = "src/index.ts"
+compatibility_date = "2024-12-30"
+
+[[durable_objects.bindings]]
+name = "PERUDO_ROOM"
+class_name = "PerudoRoom"
+
+[[kv_namespaces]]
+binding = "PERUDO_LOBBY"
+id = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+preview_id = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["PerudoRoom"]
+
+[[rules]]
+type = "ESModule"
+globs = ["**/*.js", "**/*.ts"]
